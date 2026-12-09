@@ -1,0 +1,10 @@
+{
+ "entrypoints":["day-controller","night-controller"],
+ "quorum":{"coordinator":1,"response":1},
+ "contacts":{
+  "day-controller":{"team":"blue","role":"coordinator","zone":"Asia/Kolkata","days":[0,1,2,3,4,5,6],"start":"09:00","end":"17:00","next":["day-response"]},
+  "day-response":{"team":"blue","role":"response","zone":"Asia/Kolkata","days":[0,1,2,3,4,5,6],"start":"09:00","end":"17:00","next":["day-controller"]},
+  "night-controller":{"team":"green","role":"coordinator","zone":"UTC","days":[0,1,2,3,4,5,6],"start":"11:30","end":"03:30","next":["night-response"]},
+  "night-response":{"team":"green","role":"response","zone":"UTC","days":[0,1,2,3,4,5,6],"start":"11:30","end":"03:30","next":[]}
+ }
+}
